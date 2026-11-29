@@ -1,19 +1,8 @@
 {
-  "last_run": 1795896674038,
+  "last_run": 1795915960380,
   "results": {
-    "DeclarationCheck": [],
-    "ReadmeCheck": [
-      {
-        "name": "README mentions AI usage",
-        "score": {
-          "SuspectedAi": 0.5
-        },
-        "output": [
-          "This port was done with heavy use of AI agents"
-        ]
-      }
-    ],
     "ContributorsCheck": [],
+    "DeclarationCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -22,6 +11,17 @@
         },
         "output": [
           "Of the last 100 commit messages 1 mention OpenAI"
+        ]
+      }
+    ],
+    "ReadmeCheck": [
+      {
+        "name": "README mentions AI usage",
+        "score": {
+          "SuspectedAi": 0.5
+        },
+        "output": [
+          "This port was done with heavy use of AI agents"
         ]
       }
     ]

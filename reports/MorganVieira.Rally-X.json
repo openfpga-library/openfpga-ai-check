@@ -1,6 +1,17 @@
 {
-  "last_run": 1795896199405,
+  "last_run": 1795915435871,
   "results": {
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 0.12
+        },
+        "output": [
+          "Of the last 100 commit messages 12 mention Claude"
+        ]
+      }
+    ],
     "ContributorsCheck": [],
     "DeclarationCheck": [
       {
@@ -11,17 +22,6 @@
         ]
       }
     ],
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 0.11
-        },
-        "output": [
-          "Of the last 100 commit messages 11 mention Claude"
-        ]
-      }
-    ],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -29,7 +29,16 @@
           "SuspectedAi": 0.5
         },
         "output": [
-          "com/vieira-fpga\">Vieira FPGA</a> with Claude Opus 5 (1M context) in Claude Code"
+          "com/vieira-fpga\">Vieira FPGA</a> with Claude Opus 5 (1M context) and Claude Opus 5"
+        ]
+      },
+      {
+        "name": "README mentions AI usage",
+        "score": {
+          "SuspectedAi": 0.5
+        },
+        "output": [
+          "5 in Claude Code"
         ]
       }
     ]
