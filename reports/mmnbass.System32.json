@@ -1,6 +1,26 @@
 {
-  "last_run": 1795946773748,
+  "last_run": 1795983470187,
   "results": {
+    "ReadmeCheck": [
+      {
+        "name": "README mentions AI usage",
+        "score": {
+          "SuspectedAi": 0.5
+        },
+        "output": [
+          "- **AI assistance:** Claude Code (Anthropic) wrote most of this project's code and documentation under the direction of mmnbass;"
+        ]
+      },
+      {
+        "name": "README mentions AI usage",
+        "score": {
+          "SuspectedAi": 0.5
+        },
+        "output": [
+          "OpenAI Codex served as an independent, read-only reviewer at development checkpoints"
+        ]
+      }
+    ],
     "ContributorsCheck": [],
     "CommitsCheck": [
       {
@@ -19,26 +39,6 @@
         "score": "DeclaredAi",
         "output": [
           "Author declares AI use: Claude Code, OpenAI Codex"
-        ]
-      }
-    ],
-    "ReadmeCheck": [
-      {
-        "name": "README mentions AI usage",
-        "score": {
-          "SuspectedAi": 0.5
-        },
-        "output": [
-          "- **AI assistance:** Claude Code (Anthropic) wrote most of this project's code and documentation under the direction of mmnbass;"
-        ]
-      },
-      {
-        "name": "README mentions AI usage",
-        "score": {
-          "SuspectedAi": 0.5
-        },
-        "output": [
-          "OpenAI Codex served as an independent, read-only reviewer at development checkpoints"
         ]
       }
     ]
