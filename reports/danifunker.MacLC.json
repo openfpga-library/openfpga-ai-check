@@ -1,7 +1,8 @@
 {
-  "last_run": 1795984855881,
+  "last_run": 1796010063750,
   "results": {
     "ContributorsCheck": [],
+    "DeclarationCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -41,8 +42,7 @@
           "(Fable, Opus, Sonnet models) and GPT (Codex), and borrows from MAME"
         ]
       }
-    ],
-    "DeclarationCheck": []
+    ]
   },
   "overall_score": 0.95
 }
