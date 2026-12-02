@@ -1,20 +1,20 @@
 {
-  "last_run": 1796107200586,
+  "last_run": 1796189929143,
   "results": {
-    "DeclarationCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
         "score": {
-          "SuspectedAi": 0.9
+          "SuspectedAi": 0.9047619
         },
         "output": [
-          "Of the last 60 commit messages 54 mention Claude"
+          "Of the last 63 commit messages 57 mention Claude"
         ]
       }
     ],
     "ContributorsCheck": [],
-    "ReadmeCheck": []
+    "ReadmeCheck": [],
+    "DeclarationCheck": []
   },
-  "overall_score": 0.9
+  "overall_score": 0.9047619
 }
