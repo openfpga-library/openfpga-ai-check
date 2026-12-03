@@ -1,6 +1,15 @@
 {
-  "last_run": 1796189978105,
+  "last_run": 1796280906093,
   "results": {
+    "DeclarationCheck": [
+      {
+        "name": "Author declares AI use",
+        "score": "DeclaredAi",
+        "output": [
+          "Author declares AI use: Claude Code"
+        ]
+      }
+    ],
     "ContributorsCheck": [],
     "CommitsCheck": [
       {
@@ -31,15 +40,6 @@
         },
         "output": [
           "com/claude-code)"
-        ]
-      }
-    ],
-    "DeclarationCheck": [
-      {
-        "name": "Author declares AI use",
-        "score": "DeclaredAi",
-        "output": [
-          "Author declares AI use: Claude Code"
         ]
       }
     ]
