@@ -1,7 +1,6 @@
 {
-  "last_run": 1796280908461,
+  "last_run": 1796367268038,
   "results": {
-    "ReadmeCheck": [],
     "DeclarationCheck": [
       {
         "name": "Author declares AI use",
@@ -11,6 +10,8 @@
         ]
       }
     ],
+    "ContributorsCheck": [],
+    "ReadmeCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -21,8 +22,7 @@
           "Of the last 26 commit messages 25 mention Claude"
         ]
       }
-    ],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 1.0
 }
