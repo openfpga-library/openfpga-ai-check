@@ -1,18 +1,6 @@
 {
-  "last_run": 1796403803831,
+  "last_run": 1796432403169,
   "results": {
-    "ReadmeCheck": [
-      {
-        "name": "README mentions AI usage",
-        "score": {
-          "SuspectedAi": 0.5
-        },
-        "output": [
-          "- **Claude (Anthropic)** — AI co-developer: the port, the savestate"
-        ]
-      }
-    ],
-    "DeclarationCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -24,7 +12,19 @@
         ]
       }
     ],
-    "ContributorsCheck": []
+    "DeclarationCheck": [],
+    "ContributorsCheck": [],
+    "ReadmeCheck": [
+      {
+        "name": "README mentions AI usage",
+        "score": {
+          "SuspectedAi": 0.5
+        },
+        "output": [
+          "- **Claude (Anthropic)** — AI co-developer: the port, the savestate"
+        ]
+      }
+    ]
   },
   "overall_score": 0.875
 }
