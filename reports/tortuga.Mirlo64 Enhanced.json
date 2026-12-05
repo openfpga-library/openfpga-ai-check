@@ -1,6 +1,7 @@
 {
-  "last_run": 1796466600333,
+  "last_run": 1796501763039,
   "results": {
+    "ContributorsCheck": [],
     "CommitsCheck": [],
     "DeclarationCheck": [],
     "ReadmeCheck": [
@@ -13,8 +14,7 @@
           "This development is AI assisted"
         ]
       }
-    ],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 0.5
 }
