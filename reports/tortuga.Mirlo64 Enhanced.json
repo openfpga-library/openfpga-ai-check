@@ -1,6 +1,9 @@
 {
-  "last_run": 1796526590606,
+  "last_run": 1796562668711,
   "results": {
+    "ContributorsCheck": [],
+    "CommitsCheck": [],
+    "DeclarationCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -11,10 +14,7 @@
           "This development is AI assisted"
         ]
       }
-    ],
-    "ContributorsCheck": [],
-    "DeclarationCheck": [],
-    "CommitsCheck": []
+    ]
   },
   "overall_score": 0.5
 }
