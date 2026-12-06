@@ -1,17 +1,7 @@
 {
-  "last_run": 1796502756023,
+  "last_run": 1796527564878,
   "results": {
-    "ReadmeCheck": [
-      {
-        "name": "README mentions AI usage",
-        "score": {
-          "SuspectedAi": 0.5
-        },
-        "output": [
-          "- Claude-assisted MiSTer-to-Pocket port precedent: [janisc/openfpga-NGPC](https://github"
-        ]
-      }
-    ],
+    "DeclarationCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -23,7 +13,17 @@
         ]
       }
     ],
-    "DeclarationCheck": [],
+    "ReadmeCheck": [
+      {
+        "name": "README mentions AI usage",
+        "score": {
+          "SuspectedAi": 0.5
+        },
+        "output": [
+          "- Claude-assisted MiSTer-to-Pocket port precedent: [janisc/openfpga-NGPC](https://github"
+        ]
+      }
+    ],
     "ContributorsCheck": []
   },
   "overall_score": 1.0
