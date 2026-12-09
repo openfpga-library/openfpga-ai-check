@@ -1,6 +1,18 @@
 {
-  "last_run": 1796787760375,
+  "last_run": 1796838865685,
   "results": {
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 0.875
+        },
+        "output": [
+          "Of the last 32 commits 1 were co-authored by Claude",
+          "Of the last 32 commit messages 27 mention Claude"
+        ]
+      }
+    ],
     "ContributorsCheck": [],
     "DeclarationCheck": [
       {
@@ -28,18 +40,6 @@
         },
         "output": [
           "com/claude-code)"
-        ]
-      }
-    ],
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 0.875
-        },
-        "output": [
-          "Of the last 32 commits 1 were co-authored by Claude",
-          "Of the last 32 commit messages 27 mention Claude"
         ]
       }
     ]

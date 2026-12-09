@@ -1,19 +1,19 @@
 {
-  "last_run": 1796787494798,
+  "last_run": 1796838529472,
   "results": {
-    "DeclarationCheck": [],
     "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
         "score": {
-          "SuspectedAi": 0.35
+          "SuspectedAi": 0.36
         },
         "output": [
-          "Of the last 100 commit messages 35 mention Claude"
+          "Of the last 100 commit messages 36 mention Claude"
         ]
       }
     ],
+    "DeclarationCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
