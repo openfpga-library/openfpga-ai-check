@@ -1,5 +1,5 @@
 {
-  "last_run": 1796838784289,
+  "last_run": 1796888236499,
   "results": {
     "CommitsCheck": [
       {
@@ -21,6 +21,7 @@
         ]
       }
     ],
+    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -40,8 +41,7 @@
           "OpenAI Codex served as an independent, read-only reviewer at development checkpoints"
         ]
       }
-    ],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 1.0
 }

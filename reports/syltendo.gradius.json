@@ -1,8 +1,17 @@
 {
-  "last_run": 1796838728574,
+  "last_run": 1796888169646,
   "results": {
-    "ContributorsCheck": [],
-    "DeclarationCheck": [],
+    "ReadmeCheck": [
+      {
+        "name": "README mentions AI usage",
+        "score": {
+          "SuspectedAi": 0.5
+        },
+        "output": [
+          "The technical work (fork changes, builds, packaging) was done by an AI assistant (Muse) under my direction"
+        ]
+      }
+    ],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -14,17 +23,8 @@
         ]
       }
     ],
-    "ReadmeCheck": [
-      {
-        "name": "README mentions AI usage",
-        "score": {
-          "SuspectedAi": 0.5
-        },
-        "output": [
-          "The technical work (fork changes, builds, packaging) was done by an AI assistant (Muse) under my direction"
-        ]
-      }
-    ]
+    "DeclarationCheck": [],
+    "ContributorsCheck": []
   },
   "overall_score": 0.5
 }

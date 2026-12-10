@@ -1,19 +1,6 @@
 {
-  "last_run": 1796838865685,
+  "last_run": 1796888333013,
   "results": {
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 0.875
-        },
-        "output": [
-          "Of the last 32 commits 1 were co-authored by Claude",
-          "Of the last 32 commit messages 27 mention Claude"
-        ]
-      }
-    ],
-    "ContributorsCheck": [],
     "DeclarationCheck": [
       {
         "name": "Author declares AI use",
@@ -40,6 +27,19 @@
         },
         "output": [
           "com/claude-code)"
+        ]
+      }
+    ],
+    "ContributorsCheck": [],
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 0.875
+        },
+        "output": [
+          "Of the last 32 commits 1 were co-authored by Claude",
+          "Of the last 32 commit messages 27 mention Claude"
         ]
       }
     ]

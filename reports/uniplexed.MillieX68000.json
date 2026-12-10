@@ -1,15 +1,12 @@
 {
-  "last_run": 1796838453845,
+  "last_run": 1796887836400,
   "results": {
-    "ContributorsCheck": [],
-    "CommitsCheck": [
+    "DeclarationCheck": [
       {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 1.0
-        },
+        "name": "Author declares AI use",
+        "score": "DeclaredAi",
         "output": [
-          "Of the last 4 commit messages 4 mention Claude"
+          "Author declares AI use: Claude Code"
         ]
       }
     ],
@@ -33,12 +30,15 @@
         ]
       }
     ],
-    "DeclarationCheck": [
+    "ContributorsCheck": [],
+    "CommitsCheck": [
       {
-        "name": "Author declares AI use",
-        "score": "DeclaredAi",
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 1.0
+        },
         "output": [
-          "Author declares AI use: Claude Code"
+          "Of the last 4 commit messages 4 mention Claude"
         ]
       }
     ]

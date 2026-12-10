@@ -1,9 +1,7 @@
 {
-  "last_run": 1796838692400,
+  "last_run": 1796888125750,
   "results": {
-    "ContributorsCheck": [],
     "CommitsCheck": [],
-    "DeclarationCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -14,7 +12,9 @@
           "The technical work (jtframe adaptation, builds, packaging) was done by an AI assistant (Muse) under my direction"
         ]
       }
-    ]
+    ],
+    "DeclarationCheck": [],
+    "ContributorsCheck": []
   },
   "overall_score": 0.5
 }
