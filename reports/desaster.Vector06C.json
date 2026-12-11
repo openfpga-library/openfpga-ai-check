@@ -1,7 +1,9 @@
 {
-  "last_run": 1796954015373,
+  "last_run": 1797012989599,
   "results": {
     "DeclarationCheck": [],
+    "CommitsCheck": [],
+    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -12,9 +14,7 @@
           "com/MiSTer-devel/Vector-06C_MiSTer) (with LLM assistance)"
         ]
       }
-    ],
-    "CommitsCheck": [],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 0.5
 }
