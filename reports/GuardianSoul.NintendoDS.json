@@ -1,6 +1,16 @@
 {
-  "last_run": 1796888419043,
+  "last_run": 1796952770406,
   "results": {
+    "ContributorsCheck": [],
+    "DeclarationCheck": [
+      {
+        "name": "Author declares AI use",
+        "score": "DeclaredAi",
+        "output": [
+          "Author declares AI use: Claude, Codex"
+        ]
+      }
+    ],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -30,16 +40,6 @@
         "output": [
           "Of the last 14 commits 1 were co-authored by Codex",
           "Of the last 14 commit messages 1 mention OpenAI"
-        ]
-      }
-    ],
-    "ContributorsCheck": [],
-    "DeclarationCheck": [
-      {
-        "name": "Author declares AI use",
-        "score": "DeclaredAi",
-        "output": [
-          "Author declares AI use: Claude, Codex"
         ]
       }
     ]

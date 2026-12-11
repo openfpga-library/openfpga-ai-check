@@ -1,7 +1,6 @@
 {
-  "last_run": 1796888779920,
+  "last_run": 1796953130490,
   "results": {
-    "ContributorsCheck": [],
     "DeclarationCheck": [
       {
         "name": "Author declares AI use",
@@ -11,18 +10,7 @@
         ]
       }
     ],
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 0.78
-        },
-        "output": [
-          "Of the last 100 commits 50 were co-authored by Claude",
-          "Of the last 100 commit messages 28 mention Claude or OpenAI"
-        ]
-      }
-    ],
+    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -76,6 +64,18 @@
         },
         "output": [
           "claim that AI was unused"
+        ]
+      }
+    ],
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 0.78
+        },
+        "output": [
+          "Of the last 100 commits 50 were co-authored by Claude",
+          "Of the last 100 commit messages 28 mention Claude or OpenAI"
         ]
       }
     ]

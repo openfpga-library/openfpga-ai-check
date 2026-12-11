@@ -1,8 +1,6 @@
 {
-  "last_run": 1796889719422,
+  "last_run": 1796954015373,
   "results": {
-    "ContributorsCheck": [],
-    "CommitsCheck": [],
     "DeclarationCheck": [],
     "ReadmeCheck": [
       {
@@ -14,7 +12,9 @@
           "com/MiSTer-devel/Vector-06C_MiSTer) (with LLM assistance)"
         ]
       }
-    ]
+    ],
+    "CommitsCheck": [],
+    "ContributorsCheck": []
   },
   "overall_score": 0.5
 }
