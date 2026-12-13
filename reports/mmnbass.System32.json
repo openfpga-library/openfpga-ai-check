@@ -1,18 +1,6 @@
 {
-  "last_run": 1797067400476,
+  "last_run": 1797127318468,
   "results": {
-    "ContributorsCheck": [],
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 0.14285715
-        },
-        "output": [
-          "Of the last 28 commit messages 4 mention Claude"
-        ]
-      }
-    ],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -39,6 +27,18 @@
         "score": "DeclaredAi",
         "output": [
           "Author declares AI use: Claude Code, OpenAI Codex"
+        ]
+      }
+    ],
+    "ContributorsCheck": [],
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 0.14285715
+        },
+        "output": [
+          "Of the last 28 commit messages 4 mention Claude"
         ]
       }
     ]
