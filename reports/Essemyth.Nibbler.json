@@ -1,6 +1,7 @@
 {
-  "last_run": 1797177656929,
+  "last_run": 1797229625159,
   "results": {
+    "DeclarationCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -12,6 +13,7 @@
         ]
       }
     ],
+    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -49,9 +51,7 @@
           "Claude built the core in milestones, starting from Analogue's template, with"
         ]
       }
-    ],
-    "ContributorsCheck": [],
-    "DeclarationCheck": []
+    ]
   },
   "overall_score": 1.0
 }
