@@ -1,5 +1,5 @@
 {
-  "last_run": 1797310809863,
+  "last_run": 1797387667771,
   "results": {
     "DeclarationCheck": [
       {
@@ -10,8 +10,6 @@
         ]
       }
     ],
-    "CommitsCheck": [],
-    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -40,7 +38,9 @@
           "and Anthropic Claude wrote most of the new HDL, build scripts, tests and"
         ]
       }
-    ]
+    ],
+    "ContributorsCheck": [],
+    "CommitsCheck": []
   },
   "overall_score": 1.0
 }
