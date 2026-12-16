@@ -1,20 +1,20 @@
 {
-  "last_run": 1797434113786,
+  "last_run": 1797461947644,
   "results": {
-    "ReadmeCheck": [],
+    "DeclarationCheck": [],
+    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
         "score": {
-          "SuspectedAi": 0.86206895
+          "SuspectedAi": 0.85294116
         },
         "output": [
-          "Of the last 29 commits 25 were co-authored by Claude"
+          "Of the last 34 commits 29 were co-authored by Claude"
         ]
       }
     ],
-    "DeclarationCheck": [],
-    "ContributorsCheck": []
+    "ReadmeCheck": []
   },
-  "overall_score": 0.86206895
+  "overall_score": 0.85294116
 }
