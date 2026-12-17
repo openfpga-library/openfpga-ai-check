@@ -1,7 +1,6 @@
 {
-  "last_run": 1797535318759,
+  "last_run": 1797551477121,
   "results": {
-    "ContributorsCheck": [],
     "DeclarationCheck": [],
     "ReadmeCheck": [],
     "CommitsCheck": [
@@ -14,7 +13,8 @@
           "Of the last 6 commit messages 6 mention Cursor Agent"
         ]
       }
-    ]
+    ],
+    "ContributorsCheck": []
   },
   "overall_score": 1.0
 }
