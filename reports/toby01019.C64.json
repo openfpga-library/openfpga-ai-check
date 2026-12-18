@@ -1,6 +1,8 @@
 {
-  "last_run": 1797550634598,
+  "last_run": 1797570208806,
   "results": {
+    "CommitsCheck": [],
+    "ContributorsCheck": [],
     "DeclarationCheck": [],
     "ReadmeCheck": [
       {
@@ -21,9 +23,7 @@
           "feedback are recorded; AI assistance is not a substitute for hardware testing"
         ]
       }
-    ],
-    "ContributorsCheck": [],
-    "CommitsCheck": []
+    ]
   },
   "overall_score": 0.5
 }

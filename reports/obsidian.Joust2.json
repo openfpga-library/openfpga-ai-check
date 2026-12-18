@@ -1,9 +1,9 @@
 {
-  "last_run": 1797550987656,
+  "last_run": 1797570743947,
   "results": {
-    "DeclarationCheck": [],
     "ReadmeCheck": [],
     "ContributorsCheck": [],
+    "DeclarationCheck": [],
     "CommitsCheck": [
       {
         "name": "Pre-AI check",
