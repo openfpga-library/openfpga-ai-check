@@ -1,7 +1,7 @@
 {
-  "last_run": 1797571393019,
+  "last_run": 1797597955415,
   "results": {
-    "ReadmeCheck": [],
+    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -9,12 +9,12 @@
           "SuspectedAi": 1.0
         },
         "output": [
-          "Of the last 11 commit messages 11 mention Cursor Agent or Claude"
+          "Of the last 11 commit messages 11 mention Claude or Cursor Agent"
         ]
       }
     ],
-    "ContributorsCheck": [],
-    "DeclarationCheck": []
+    "DeclarationCheck": [],
+    "ReadmeCheck": []
   },
   "overall_score": 1.0
 }
