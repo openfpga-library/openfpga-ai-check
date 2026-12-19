@@ -1,9 +1,7 @@
 {
-  "last_run": 1797621314973,
+  "last_run": 1797638492476,
   "results": {
     "DeclarationCheck": [],
-    "ReadmeCheck": [],
-    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -14,7 +12,9 @@
           "Of the last 3 commit messages 3 mention Cursor Agent"
         ]
       }
-    ]
+    ],
+    "ReadmeCheck": [],
+    "ContributorsCheck": []
   },
   "overall_score": 1.0
 }
