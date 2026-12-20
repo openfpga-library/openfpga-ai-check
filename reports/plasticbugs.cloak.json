@@ -1,7 +1,8 @@
 {
-  "last_run": 1797753910531,
+  "last_run": 1797777243968,
   "results": {
     "ReadmeCheck": [],
+    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -13,7 +14,6 @@
         ]
       }
     ],
-    "ContributorsCheck": [],
     "DeclarationCheck": []
   },
   "overall_score": 1.0
