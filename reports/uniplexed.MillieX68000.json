@@ -1,7 +1,6 @@
 {
-  "last_run": 1797829292952,
+  "last_run": 1797864600558,
   "results": {
-    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -41,7 +40,8 @@
           "Author declares AI use: Claude Code"
         ]
       }
-    ]
+    ],
+    "ContributorsCheck": []
   },
   "overall_score": 1.0
 }

@@ -1,17 +1,6 @@
 {
-  "last_run": 1797830923418,
+  "last_run": 1797866225163,
   "results": {
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 0.95
-        },
-        "output": [
-          "Of the last 100 commit messages 95 mention Claude"
-        ]
-      }
-    ],
     "DeclarationCheck": [],
     "ContributorsCheck": [],
     "ReadmeCheck": [
@@ -40,6 +29,17 @@
         },
         "output": [
           "(Fable, Opus, Sonnet models) and GPT (Codex), and borrows from MAME"
+        ]
+      }
+    ],
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 0.95
+        },
+        "output": [
+          "Of the last 100 commit messages 95 mention Claude"
         ]
       }
     ]

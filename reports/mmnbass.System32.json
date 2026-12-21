@@ -1,12 +1,24 @@
 {
-  "last_run": 1797829594745,
+  "last_run": 1797864898087,
   "results": {
+    "ContributorsCheck": [],
     "DeclarationCheck": [
       {
         "name": "Author declares AI use",
         "score": "DeclaredAi",
         "output": [
           "Author declares AI use: Claude Code, OpenAI Codex"
+        ]
+      }
+    ],
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 0.125
+        },
+        "output": [
+          "Of the last 32 commit messages 4 mention Claude"
         ]
       }
     ],
@@ -29,19 +41,7 @@
           "OpenAI Codex served as an independent, read-only reviewer at development checkpoints"
         ]
       }
-    ],
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 0.125
-        },
-        "output": [
-          "Of the last 32 commit messages 4 mention Claude"
-        ]
-      }
-    ],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 1.0
 }
