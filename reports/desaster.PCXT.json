@@ -1,5 +1,5 @@
 {
-  "last_run": 1797810414890,
+  "last_run": 1797830945878,
   "results": {
     "CommitsCheck": [
       {
@@ -12,8 +12,6 @@
         ]
       }
     ],
-    "ContributorsCheck": [],
-    "DeclarationCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -24,7 +22,9 @@
           "This port was done with heavy use of AI agents"
         ]
       }
-    ]
+    ],
+    "DeclarationCheck": [],
+    "ContributorsCheck": []
   },
   "overall_score": 0.5
 }
