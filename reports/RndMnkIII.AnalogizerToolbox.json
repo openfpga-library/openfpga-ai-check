@@ -1,6 +1,8 @@
 {
-  "last_run": 1797864470577,
+  "last_run": 1797893741007,
   "results": {
+    "DeclarationCheck": [],
+    "ReadmeCheck": [],
     "ContributorsCheck": [],
     "CommitsCheck": [
       {
@@ -12,9 +14,7 @@
           "Of the last 36 commits 31 were co-authored by Claude"
         ]
       }
-    ],
-    "ReadmeCheck": [],
-    "DeclarationCheck": []
+    ]
   },
   "overall_score": 0.8611111
 }
