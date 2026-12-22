@@ -1,7 +1,6 @@
 {
-  "last_run": 1797954501944,
+  "last_run": 1797974817039,
   "results": {
-    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -13,7 +12,6 @@
         ]
       }
     ],
-    "DeclarationCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -24,7 +22,9 @@
           "The technical work (fork changes, builds, packaging) was done by an AI assistant (Muse) under my direction"
         ]
       }
-    ]
+    ],
+    "ContributorsCheck": [],
+    "DeclarationCheck": []
   },
   "overall_score": 0.5
 }

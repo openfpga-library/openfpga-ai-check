@@ -1,8 +1,19 @@
 {
-  "last_run": 1797955257632,
+  "last_run": 1797975655445,
   "results": {
-    "ContributorsCheck": [],
     "DeclarationCheck": [],
+    "ContributorsCheck": [],
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 0.9710145
+        },
+        "output": [
+          "Of the last 69 commit messages 67 mention Claude"
+        ]
+      }
+    ],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -20,17 +31,6 @@
         },
         "output": [
           "md](CLAUDE"
-        ]
-      }
-    ],
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 0.9710145
-        },
-        "output": [
-          "Of the last 69 commit messages 67 mention Claude"
         ]
       }
     ]

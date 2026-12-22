@@ -1,5 +1,5 @@
 {
-  "last_run": 1797954711025,
+  "last_run": 1797975066825,
   "results": {
     "CommitsCheck": [
       {
@@ -13,6 +13,8 @@
         ]
       }
     ],
+    "ContributorsCheck": [],
+    "DeclarationCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -23,9 +25,7 @@
           "To be clear and upfront, this port was assisted by Claude"
         ]
       }
-    ],
-    "DeclarationCheck": [],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 0.96428573
 }

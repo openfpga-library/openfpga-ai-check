@@ -1,8 +1,9 @@
 {
-  "last_run": 1797954924810,
+  "last_run": 1797975320321,
   "results": {
-    "DeclarationCheck": [],
     "CommitsCheck": [],
+    "ContributorsCheck": [],
+    "DeclarationCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -13,8 +14,7 @@
           "Like my first effort, this was done entirely with the help of ChatGPT / Codex, and done as a proof of concept"
         ]
       }
-    ],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 0.5
 }
