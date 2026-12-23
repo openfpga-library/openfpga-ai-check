@@ -1,6 +1,8 @@
 {
-  "last_run": 1797992911540,
+  "last_run": 1798026366505,
   "results": {
+    "ContributorsCheck": [],
+    "DeclarationCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -31,9 +33,7 @@
           "Of the last 13 commits 3 were co-authored by Claude"
         ]
       }
-    ],
-    "DeclarationCheck": [],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 0.5
 }

@@ -1,7 +1,6 @@
 {
-  "last_run": 1797992205536,
+  "last_run": 1798025609262,
   "results": {
-    "ReadmeCheck": [],
     "DeclarationCheck": [
       {
         "name": "Author declares AI use",
@@ -11,6 +10,7 @@
         ]
       }
     ],
+    "ReadmeCheck": [],
     "ContributorsCheck": [],
     "CommitsCheck": [
       {
