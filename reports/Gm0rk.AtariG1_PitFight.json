@@ -1,7 +1,9 @@
 {
-  "last_run": 1798071179816,
+  "last_run": 1798101728382,
   "results": {
+    "CommitsCheck": [],
     "DeclarationCheck": [],
+    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -12,9 +14,7 @@
           "> (Claude, by Anthropic - Opus 5"
         ]
       }
-    ],
-    "ContributorsCheck": [],
-    "CommitsCheck": []
+    ]
   },
   "overall_score": 0.5
 }
