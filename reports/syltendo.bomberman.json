@@ -1,8 +1,9 @@
 {
-  "last_run": 1798101327816,
+  "last_run": 1798132407959,
   "results": {
-    "ContributorsCheck": [],
     "CommitsCheck": [],
+    "DeclarationCheck": [],
+    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -13,8 +14,7 @@
           "AI tools took charge of the technical side, and I did the hardware testing"
         ]
       }
-    ],
-    "DeclarationCheck": []
+    ]
   },
   "overall_score": 0.5
 }
