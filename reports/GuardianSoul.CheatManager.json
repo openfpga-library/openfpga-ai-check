@@ -1,17 +1,6 @@
 {
-  "last_run": 1798152007424,
+  "last_run": 1798176637649,
   "results": {
-    "DeclarationCheck": [
-      {
-        "name": "Author declares AI use",
-        "score": "DeclaredAi",
-        "output": [
-          "Author declares AI use: Claude"
-        ]
-      }
-    ],
-    "CommitsCheck": [],
-    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -22,7 +11,18 @@
           "Cheat Manager and its plugin were written with AI coding assistants (Anthropic Claude): the hardware, the program, the plugin, the tests and the documentation"
         ]
       }
-    ]
+    ],
+    "CommitsCheck": [],
+    "DeclarationCheck": [
+      {
+        "name": "Author declares AI use",
+        "score": "DeclaredAi",
+        "output": [
+          "Author declares AI use: Claude"
+        ]
+      }
+    ],
+    "ContributorsCheck": []
   },
   "overall_score": 1.0
 }

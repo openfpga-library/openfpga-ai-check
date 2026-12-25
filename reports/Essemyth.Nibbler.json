@@ -1,8 +1,7 @@
 {
-  "last_run": 1798152928712,
+  "last_run": 1798177579683,
   "results": {
     "DeclarationCheck": [],
-    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -51,7 +50,8 @@
           "Claude built the core in milestones, starting from Analogue's template, with"
         ]
       }
-    ]
+    ],
+    "ContributorsCheck": []
   },
   "overall_score": 1.0
 }
