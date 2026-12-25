@@ -1,8 +1,6 @@
 {
-  "last_run": 1798176752217,
+  "last_run": 1798205378031,
   "results": {
-    "CommitsCheck": [],
-    "ContributorsCheck": [],
     "DeclarationCheck": [
       {
         "name": "Author declares AI use",
@@ -12,6 +10,7 @@
         ]
       }
     ],
+    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -22,7 +21,8 @@
           "Codex and Claude really rose to the task"
         ]
       }
-    ]
+    ],
+    "CommitsCheck": []
   },
   "overall_score": 1.0
 }
