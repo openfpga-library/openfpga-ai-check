@@ -1,16 +1,6 @@
 {
-  "last_run": 1798289281149,
+  "last_run": 1798310738363,
   "results": {
-    "DeclarationCheck": [
-      {
-        "name": "Author declares AI use",
-        "score": "DeclaredAi",
-        "output": [
-          "Author declares AI use: Codex, Claude"
-        ]
-      }
-    ],
-    "CommitsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -22,7 +12,17 @@
         ]
       }
     ],
-    "ContributorsCheck": []
+    "ContributorsCheck": [],
+    "DeclarationCheck": [
+      {
+        "name": "Author declares AI use",
+        "score": "DeclaredAi",
+        "output": [
+          "Author declares AI use: Codex, Claude"
+        ]
+      }
+    ],
+    "CommitsCheck": []
   },
   "overall_score": 1.0
 }
