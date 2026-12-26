@@ -1,5 +1,5 @@
 {
-  "last_run": 1798263782965,
+  "last_run": 1798290658715,
   "results": {
     "CommitsCheck": [
       {
@@ -10,9 +10,9 @@
         ]
       }
     ],
-    "DeclarationCheck": [],
     "ContributorsCheck": [],
-    "ReadmeCheck": []
+    "ReadmeCheck": [],
+    "DeclarationCheck": []
   },
   "overall_score": 0.0
 }
