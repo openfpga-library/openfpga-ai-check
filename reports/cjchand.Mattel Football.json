@@ -1,6 +1,8 @@
 {
-  "last_run": 1798244057405,
+  "last_run": 1798264227970,
   "results": {
+    "ContributorsCheck": [],
+    "DeclarationCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -22,9 +24,7 @@
           "> Note: As shown in the contributors section, Claude was used to create"
         ]
       }
-    ],
-    "DeclarationCheck": [],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 0.9019608
 }
