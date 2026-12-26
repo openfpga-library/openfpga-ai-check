@@ -1,6 +1,8 @@
 {
-  "last_run": 1798227798172,
+  "last_run": 1798242683925,
   "results": {
+    "DeclarationCheck": [],
+    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -12,8 +14,6 @@
         ]
       }
     ],
-    "DeclarationCheck": [],
-    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -21,7 +21,7 @@
           "SuspectedAi": 0.09
         },
         "output": [
-          "Of the last 100 commit messages 9 mention Claude or OpenAI"
+          "Of the last 100 commit messages 9 mention OpenAI or Claude"
         ]
       }
     ]

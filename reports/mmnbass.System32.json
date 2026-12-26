@@ -1,17 +1,6 @@
 {
-  "last_run": 1798228187635,
+  "last_run": 1798242999005,
   "results": {
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 0.11764706
-        },
-        "output": [
-          "Of the last 34 commit messages 4 mention Claude"
-        ]
-      }
-    ],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -29,6 +18,17 @@
         },
         "output": [
           "OpenAI Codex served as an independent, read-only reviewer at development checkpoints"
+        ]
+      }
+    ],
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 0.11764706
+        },
+        "output": [
+          "Of the last 34 commit messages 4 mention Claude"
         ]
       }
     ],
