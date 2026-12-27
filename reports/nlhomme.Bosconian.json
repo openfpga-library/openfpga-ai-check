@@ -1,6 +1,7 @@
 {
-  "last_run": 1798311961545,
+  "last_run": 1798329154091,
   "results": {
+    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -40,7 +41,6 @@
       }
     ],
     "DeclarationCheck": [],
-    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",

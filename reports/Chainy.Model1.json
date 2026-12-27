@@ -1,5 +1,5 @@
 {
-  "last_run": 1798310957338,
+  "last_run": 1798328167337,
   "results": {
     "CommitsCheck": [
       {
@@ -12,7 +12,6 @@
         ]
       }
     ],
-    "ContributorsCheck": [],
     "DeclarationCheck": [],
     "ReadmeCheck": [
       {
@@ -33,7 +32,8 @@
           "- Written with **Claude** (Anthropic)"
         ]
       }
-    ]
+    ],
+    "ContributorsCheck": []
   },
   "overall_score": 1.0
 }
