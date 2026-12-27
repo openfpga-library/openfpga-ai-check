@@ -1,18 +1,7 @@
 {
-  "last_run": 1798349677679,
+  "last_run": 1798397619779,
   "results": {
     "ContributorsCheck": [],
-    "ReadmeCheck": [
-      {
-        "name": "README mentions AI usage",
-        "score": {
-          "SuspectedAi": 0.5
-        },
-        "output": [
-          "To be clear and upfront, this port was assisted by Claude"
-        ]
-      }
-    ],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -22,6 +11,17 @@
         "output": [
           "Of the last 100 commits 96 were co-authored by Claude",
           "Of the last 100 commit messages 3 mention Claude"
+        ]
+      }
+    ],
+    "ReadmeCheck": [
+      {
+        "name": "README mentions AI usage",
+        "score": {
+          "SuspectedAi": 0.5
+        },
+        "output": [
+          "To be clear and upfront, this port was assisted by Claude"
         ]
       }
     ],
