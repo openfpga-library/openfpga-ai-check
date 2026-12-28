@@ -1,5 +1,5 @@
 {
-  "last_run": 1798415434442,
+  "last_run": 1798437577789,
   "results": {
     "ReadmeCheck": [
       {
@@ -12,6 +12,8 @@
         ]
       }
     ],
+    "ContributorsCheck": [],
+    "DeclarationCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -22,9 +24,7 @@
           "Of the last 100 commit messages 91 mention Claude"
         ]
       }
-    ],
-    "ContributorsCheck": [],
-    "DeclarationCheck": []
+    ]
   },
   "overall_score": 0.91
 }

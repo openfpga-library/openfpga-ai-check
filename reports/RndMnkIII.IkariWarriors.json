@@ -1,8 +1,18 @@
 {
-  "last_run": 1798415550941,
+  "last_run": 1798437718926,
   "results": {
+    "ReadmeCheck": [
+      {
+        "name": "README mentions AI usage",
+        "score": {
+          "SuspectedAi": 0.5
+        },
+        "output": [
+          "Both were developed by **Claude** (Anthropic's AI model), under the direction of @RndMnkIII"
+        ]
+      }
+    ],
     "DeclarationCheck": [],
-    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -14,17 +24,7 @@
         ]
       }
     ],
-    "ReadmeCheck": [
-      {
-        "name": "README mentions AI usage",
-        "score": {
-          "SuspectedAi": 0.5
-        },
-        "output": [
-          "Both were developed by **Claude** (Anthropic's AI model), under the direction of @RndMnkIII"
-        ]
-      }
-    ]
+    "ContributorsCheck": []
   },
   "overall_score": 1.0
 }
