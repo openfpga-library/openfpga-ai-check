@@ -1,5 +1,5 @@
 {
-  "last_run": 1798437810062,
+  "last_run": 1798474775664,
   "results": {
     "ReadmeCheck": [
       {
@@ -12,6 +12,8 @@
         ]
       }
     ],
+    "ContributorsCheck": [],
+    "CommitsCheck": [],
     "DeclarationCheck": [
       {
         "name": "Author declares AI use",
@@ -20,9 +22,7 @@
           "Author declares AI use: Codex, Claude"
         ]
       }
-    ],
-    "CommitsCheck": [],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 1.0
 }

@@ -1,6 +1,7 @@
 {
-  "last_run": 1798438225225,
+  "last_run": 1798475146064,
   "results": {
+    "CommitsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -8,22 +9,11 @@
           "SuspectedAi": 0.5
         },
         "output": [
-          "The technical work (fork changes, builds, packaging) was done by an AI assistant (Muse) under my direction"
+          "The technical work (fork changes, builds, packaging) was done by AI assistants under my direction"
         ]
       }
     ],
     "ContributorsCheck": [],
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 0.07
-        },
-        "output": [
-          "Of the last 100 commit messages 7 mention Claude"
-        ]
-      }
-    ],
     "DeclarationCheck": []
   },
   "overall_score": 0.5

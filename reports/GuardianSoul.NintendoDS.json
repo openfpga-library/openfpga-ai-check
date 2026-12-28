@@ -1,28 +1,7 @@
 {
-  "last_run": 1798438470944,
+  "last_run": 1798475349452,
   "results": {
     "ContributorsCheck": [],
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 0.11111111
-        },
-        "output": [
-          "Of the last 18 commits 1 were co-authored by Codex",
-          "Of the last 18 commit messages 1 mention OpenAI"
-        ]
-      }
-    ],
-    "DeclarationCheck": [
-      {
-        "name": "Author declares AI use",
-        "score": "DeclaredAi",
-        "output": [
-          "Author declares AI use: Claude, Codex"
-        ]
-      }
-    ],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -40,6 +19,27 @@
         },
         "output": [
           "OpenAI Codex and Anthropic Claude wrote nearly all of the HDL,"
+        ]
+      }
+    ],
+    "DeclarationCheck": [
+      {
+        "name": "Author declares AI use",
+        "score": "DeclaredAi",
+        "output": [
+          "Author declares AI use: Claude, Codex"
+        ]
+      }
+    ],
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 0.11111111
+        },
+        "output": [
+          "Of the last 18 commits 1 were co-authored by Codex",
+          "Of the last 18 commit messages 1 mention OpenAI"
         ]
       }
     ]
