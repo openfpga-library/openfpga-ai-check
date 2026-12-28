@@ -1,9 +1,6 @@
 {
-  "last_run": 1798398831663,
+  "last_run": 1798416406449,
   "results": {
-    "DeclarationCheck": [],
-    "CommitsCheck": [],
-    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -14,7 +11,10 @@
           "- **auricom79** — Pocket port project and hardware testing, developed with assistance from OpenAI Codex"
         ]
       }
-    ]
+    ],
+    "DeclarationCheck": [],
+    "CommitsCheck": [],
+    "ContributorsCheck": []
   },
   "overall_score": 0.5
 }
