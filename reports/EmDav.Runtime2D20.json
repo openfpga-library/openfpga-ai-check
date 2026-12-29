@@ -1,6 +1,7 @@
 {
-  "last_run": 1798508455541,
+  "last_run": 1798536036266,
   "results": {
+    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -9,15 +10,6 @@
         },
         "output": [
           "Claude helped to write this core"
-        ]
-      }
-    ],
-    "DeclarationCheck": [
-      {
-        "name": "Author declares AI use",
-        "score": "DeclaredAi",
-        "output": [
-          "Author declares AI use: Claude"
         ]
       }
     ],
@@ -32,7 +24,15 @@
         ]
       }
     ],
-    "ContributorsCheck": []
+    "DeclarationCheck": [
+      {
+        "name": "Author declares AI use",
+        "score": "DeclaredAi",
+        "output": [
+          "Author declares AI use: Claude"
+        ]
+      }
+    ]
   },
   "overall_score": 1.0
 }
