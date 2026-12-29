@@ -1,6 +1,7 @@
 {
-  "last_run": 1798536057030,
+  "last_run": 1798566616143,
   "results": {
+    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -9,6 +10,15 @@
         },
         "output": [
           "Claude (Anthropic) helped write the port"
+        ]
+      }
+    ],
+    "DeclarationCheck": [
+      {
+        "name": "Author declares AI use",
+        "score": "DeclaredAi",
+        "output": [
+          "Author declares AI use: Claude"
         ]
       }
     ],
@@ -22,17 +32,7 @@
           "Of the last 1 commit messages 1 mention Claude"
         ]
       }
-    ],
-    "DeclarationCheck": [
-      {
-        "name": "Author declares AI use",
-        "score": "DeclaredAi",
-        "output": [
-          "Author declares AI use: Claude"
-        ]
-      }
-    ],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 1.0
 }

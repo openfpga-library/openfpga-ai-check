@@ -1,8 +1,6 @@
 {
-  "last_run": 1798537979051,
+  "last_run": 1798568325984,
   "results": {
-    "ContributorsCheck": [],
-    "DeclarationCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -33,7 +31,9 @@
           "`Co-Authored-By: Claude` line"
         ]
       }
-    ]
+    ],
+    "ContributorsCheck": [],
+    "DeclarationCheck": []
   },
   "overall_score": 0.92
 }

@@ -1,8 +1,9 @@
 {
-  "last_run": 1798536015377,
+  "last_run": 1798566581855,
   "results": {
     "ContributorsCheck": [],
     "CommitsCheck": [],
+    "ReadmeCheck": [],
     "DeclarationCheck": [
       {
         "name": "Author declares AI use",
@@ -11,8 +12,7 @@
           "Author declares AI use: OpenAI Codex"
         ]
       }
-    ],
-    "ReadmeCheck": []
+    ]
   },
   "overall_score": 1.0
 }

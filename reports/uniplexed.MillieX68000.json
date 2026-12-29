@@ -1,26 +1,6 @@
 {
-  "last_run": 1798537294052,
+  "last_run": 1798567744119,
   "results": {
-    "ReadmeCheck": [
-      {
-        "name": "README mentions AI usage",
-        "score": {
-          "SuspectedAi": 0.5
-        },
-        "output": [
-          "MillieX68000 was developed with [Claude Code](https://claude"
-        ]
-      },
-      {
-        "name": "README mentions AI usage",
-        "score": {
-          "SuspectedAi": 0.5
-        },
-        "output": [
-          "com/claude-code), Anthropic's AI coding assistant"
-        ]
-      }
-    ],
     "DeclarationCheck": [
       {
         "name": "Author declares AI use",
@@ -38,6 +18,26 @@
         },
         "output": [
           "Of the last 5 commit messages 5 mention Claude"
+        ]
+      }
+    ],
+    "ReadmeCheck": [
+      {
+        "name": "README mentions AI usage",
+        "score": {
+          "SuspectedAi": 0.5
+        },
+        "output": [
+          "MillieX68000 was developed with [Claude Code](https://claude"
+        ]
+      },
+      {
+        "name": "README mentions AI usage",
+        "score": {
+          "SuspectedAi": 0.5
+        },
+        "output": [
+          "com/claude-code), Anthropic's AI coding assistant"
         ]
       }
     ],
