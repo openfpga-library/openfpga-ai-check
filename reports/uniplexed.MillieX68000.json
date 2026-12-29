@@ -1,6 +1,15 @@
 {
-  "last_run": 1798474948808,
+  "last_run": 1798509775739,
   "results": {
+    "DeclarationCheck": [
+      {
+        "name": "Author declares AI use",
+        "score": "DeclaredAi",
+        "output": [
+          "Author declares AI use: Claude Code"
+        ]
+      }
+    ],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -18,15 +27,6 @@
         },
         "output": [
           "com/claude-code), Anthropic's AI coding assistant"
-        ]
-      }
-    ],
-    "DeclarationCheck": [
-      {
-        "name": "Author declares AI use",
-        "score": "DeclaredAi",
-        "output": [
-          "Author declares AI use: Claude Code"
         ]
       }
     ],

@@ -1,7 +1,7 @@
 {
-  "last_run": 1798473994146,
+  "last_run": 1798508660735,
   "results": {
-    "DeclarationCheck": [],
+    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -13,6 +13,7 @@
         ]
       }
     ],
+    "DeclarationCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -23,8 +24,7 @@
           "3 changes to the Pocket and Analogizer adaptation were developed by **Claude** (Anthropic's AI model), under the direction of @RndMnkIII"
         ]
       }
-    ],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 0.5
 }

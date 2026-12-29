@@ -1,18 +1,7 @@
 {
-  "last_run": 1798473854577,
+  "last_run": 1798508496728,
   "results": {
     "ContributorsCheck": [],
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 0.051282052
-        },
-        "output": [
-          "Of the last 78 commits 4 were co-authored by Claude"
-        ]
-      }
-    ],
     "DeclarationCheck": [],
     "ReadmeCheck": [
       {
@@ -22,6 +11,17 @@
         },
         "output": [
           "1, drizzt's LLM assisted port of the"
+        ]
+      }
+    ],
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 0.051282052
+        },
+        "output": [
+          "Of the last 78 commits 4 were co-authored by Claude"
         ]
       }
     ]
