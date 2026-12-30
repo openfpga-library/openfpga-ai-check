@@ -1,5 +1,5 @@
 {
-  "last_run": 1798586571709,
+  "last_run": 1798609879637,
   "results": {
     "CommitsCheck": [
       {
@@ -13,8 +13,8 @@
         ]
       }
     ],
-    "DeclarationCheck": [],
     "ContributorsCheck": [],
+    "DeclarationCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",

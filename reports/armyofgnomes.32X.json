@@ -1,6 +1,7 @@
 {
-  "last_run": 1798587001846,
+  "last_run": 1798610194618,
   "results": {
+    "DeclarationCheck": [],
     "ContributorsCheck": [],
     "CommitsCheck": [
       {
@@ -69,8 +70,7 @@
           "com/claude-code),"
         ]
       }
-    ],
-    "DeclarationCheck": []
+    ]
   },
   "overall_score": 0.9895833
 }
