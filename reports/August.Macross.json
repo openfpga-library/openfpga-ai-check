@@ -1,6 +1,8 @@
 {
-  "last_run": 1798566943271,
+  "last_run": 1798586861248,
   "results": {
+    "DeclarationCheck": [],
+    "ContributorsCheck": [],
     "CommitsCheck": [],
     "ReadmeCheck": [
       {
@@ -30,9 +32,7 @@
           "The full story, including the mistakes, workflow changes, context problems, migration packages, and what I learned about using AI as a technical collaborator, is here:"
         ]
       }
-    ],
-    "DeclarationCheck": [],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 0.5
 }

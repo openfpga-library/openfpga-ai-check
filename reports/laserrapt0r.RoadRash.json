@@ -1,0 +1,47 @@
+{
+  "last_run": 1798586465020,
+  "results": {
+    "ReadmeCheck": [
+      {
+        "name": "README mentions AI usage",
+        "score": {
+          "SuspectedAi": 0.5
+        },
+        "output": [
+          "written by Claude (Anthropic) using Claude Code, directed by laserrapt0r"
+        ]
+      },
+      {
+        "name": "README mentions AI usage",
+        "score": {
+          "SuspectedAi": 0.5
+        },
+        "output": [
+          "No AI runs in the core itself"
+        ]
+      }
+    ],
+    "DeclarationCheck": [
+      {
+        "name": "Author declares AI use",
+        "score": "DeclaredAi",
+        "output": [
+          "Author declares AI use: Claude"
+        ]
+      }
+    ],
+    "ContributorsCheck": [],
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 1.0
+        },
+        "output": [
+          "Of the last 1 commit messages 1 mention Claude"
+        ]
+      }
+    ]
+  },
+  "overall_score": 1.0
+}

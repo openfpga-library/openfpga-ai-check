@@ -1,6 +1,8 @@
 {
-  "last_run": 1798567595593,
+  "last_run": 1798587603246,
   "results": {
+    "CommitsCheck": [],
+    "DeclarationCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -8,22 +10,10 @@
           "SuspectedAi": 0.5
         },
         "output": [
-          "AI tools took charge of the technical side, and I did the hardware testing"
+          "The technical work (fork changes, builds, packaging) was done by AI assistants under my direction, and I did the hardware testing"
         ]
       }
     ],
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 0.09
-        },
-        "output": [
-          "Of the last 100 commit messages 9 mention Claude or OpenAI"
-        ]
-      }
-    ],
-    "DeclarationCheck": [],
     "ContributorsCheck": []
   },
   "overall_score": 0.5

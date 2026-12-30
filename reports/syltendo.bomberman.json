@@ -1,6 +1,8 @@
 {
-  "last_run": 1798567513220,
+  "last_run": 1798587507382,
   "results": {
+    "CommitsCheck": [],
+    "ContributorsCheck": [],
     "DeclarationCheck": [],
     "ReadmeCheck": [
       {
@@ -9,12 +11,10 @@
           "SuspectedAi": 0.5
         },
         "output": [
-          "AI tools took charge of the technical side, and I did the hardware testing"
+          "The technical work was done by AI assistants under my direction, and I did the hardware testing"
         ]
       }
-    ],
-    "CommitsCheck": [],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 0.5
 }
