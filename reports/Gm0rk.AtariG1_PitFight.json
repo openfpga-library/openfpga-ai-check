@@ -1,6 +1,8 @@
 {
-  "last_run": 1798610887415,
+  "last_run": 1798640637735,
   "results": {
+    "ContributorsCheck": [],
+    "CommitsCheck": [],
     "DeclarationCheck": [],
     "ReadmeCheck": [
       {
@@ -12,9 +14,7 @@
           "> (Claude, by Anthropic - Opus 5"
         ]
       }
-    ],
-    "ContributorsCheck": [],
-    "CommitsCheck": []
+    ]
   },
   "overall_score": 0.5
 }
