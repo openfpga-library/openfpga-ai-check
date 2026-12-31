@@ -1,7 +1,6 @@
 {
-  "last_run": 1798663267689,
+  "last_run": 1798683795678,
   "results": {
-    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -10,15 +9,6 @@
         },
         "output": [
           "Of the last 1 commit messages 1 mention Claude"
-        ]
-      }
-    ],
-    "DeclarationCheck": [
-      {
-        "name": "Author declares AI use",
-        "score": "DeclaredAi",
-        "output": [
-          "Author declares AI use: Claude"
         ]
       }
     ],
@@ -32,7 +22,17 @@
           "Claude (Anthropic) helped write the port"
         ]
       }
-    ]
+    ],
+    "DeclarationCheck": [
+      {
+        "name": "Author declares AI use",
+        "score": "DeclaredAi",
+        "output": [
+          "Author declares AI use: Claude"
+        ]
+      }
+    ],
+    "ContributorsCheck": []
   },
   "overall_score": 1.0
 }

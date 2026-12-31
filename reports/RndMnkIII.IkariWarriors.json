@@ -1,19 +1,8 @@
 {
-  "last_run": 1798664226906,
+  "last_run": 1798684473572,
   "results": {
-    "ContributorsCheck": [],
     "DeclarationCheck": [],
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 1.0
-        },
-        "output": [
-          "Of the last 18 commits 18 were co-authored by Claude"
-        ]
-      }
-    ],
+    "ContributorsCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -22,6 +11,17 @@
         },
         "output": [
           "Both were developed by **Claude** (Anthropic's AI model), under the direction of @RndMnkIII"
+        ]
+      }
+    ],
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 1.0
+        },
+        "output": [
+          "Of the last 18 commits 18 were co-authored by Claude"
         ]
       }
     ]
