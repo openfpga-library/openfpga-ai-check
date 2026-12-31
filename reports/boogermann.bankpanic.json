@@ -1,7 +1,8 @@
 {
-  "last_run": 1798718940568,
+  "last_run": 1798750473034,
   "results": {
     "ReadmeCheck": [],
+    "ContributorsCheck": [],
     "DeclarationCheck": [],
     "CommitsCheck": [
       {
@@ -11,8 +12,7 @@
           "All commits before 2026"
         ]
       }
-    ],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 0.0
 }

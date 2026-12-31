@@ -1,7 +1,6 @@
 {
-  "last_run": 1798719572374,
+  "last_run": 1798750883140,
   "results": {
-    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -24,7 +23,8 @@
           "> Disclosure: Claude was used to implement this project"
         ]
       }
-    ]
+    ],
+    "ContributorsCheck": []
   },
   "overall_score": 0.91
 }
