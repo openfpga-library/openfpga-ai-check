@@ -1,7 +1,6 @@
 {
-  "last_run": 1798685233926,
+  "last_run": 1798720896223,
   "results": {
-    "CommitsCheck": [],
     "ContributorsCheck": [],
     "DeclarationCheck": [],
     "ReadmeCheck": [
@@ -23,7 +22,8 @@
           "Like my first effort, this was done entirely with the help of ChatGPT / Codex, and done as a proof of concept"
         ]
       }
-    ]
+    ],
+    "CommitsCheck": []
   },
   "overall_score": 0.5
 }

@@ -1,15 +1,6 @@
 {
-  "last_run": 1798685285315,
+  "last_run": 1798720978126,
   "results": {
-    "DeclarationCheck": [
-      {
-        "name": "Author declares AI use",
-        "score": "DeclaredAi",
-        "output": [
-          "Author declares AI use: Claude, Codex"
-        ]
-      }
-    ],
     "ContributorsCheck": [],
     "CommitsCheck": [],
     "ReadmeCheck": [
@@ -38,6 +29,15 @@
         },
         "output": [
           "and Anthropic Claude wrote most of the new HDL, build scripts, tests and"
+        ]
+      }
+    ],
+    "DeclarationCheck": [
+      {
+        "name": "Author declares AI use",
+        "score": "DeclaredAi",
+        "output": [
+          "Author declares AI use: Claude, Codex"
         ]
       }
     ]
