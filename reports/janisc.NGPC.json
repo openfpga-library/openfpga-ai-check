@@ -1,6 +1,8 @@
 {
-  "last_run": 1798771085373,
+  "last_run": 1798806631914,
   "results": {
+    "DeclarationCheck": [],
+    "ContributorsCheck": [],
     "CommitsCheck": [
       {
         "name": "Co-author check",
@@ -12,7 +14,6 @@
         ]
       }
     ],
-    "DeclarationCheck": [],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -23,8 +24,7 @@
           "- **Claude (Anthropic)** — AI co-developer: the port, the savestate"
         ]
       }
-    ],
-    "ContributorsCheck": []
+    ]
   },
   "overall_score": 0.875
 }

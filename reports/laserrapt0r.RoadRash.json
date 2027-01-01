@@ -1,6 +1,17 @@
 {
-  "last_run": 1798770912364,
+  "last_run": 1798806448156,
   "results": {
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 1.0
+        },
+        "output": [
+          "Of the last 5 commit messages 5 mention Claude"
+        ]
+      }
+    ],
     "ContributorsCheck": [],
     "DeclarationCheck": [
       {
@@ -28,17 +39,6 @@
         },
         "output": [
           "No AI runs in the core itself"
-        ]
-      }
-    ],
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 1.0
-        },
-        "output": [
-          "Of the last 5 commit messages 5 mention Claude"
         ]
       }
     ]

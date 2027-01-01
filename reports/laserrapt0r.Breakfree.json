@@ -1,17 +1,6 @@
 {
-  "last_run": 1798771883152,
+  "last_run": 1798807520552,
   "results": {
-    "CommitsCheck": [
-      {
-        "name": "Co-author check",
-        "score": {
-          "SuspectedAi": 1.0
-        },
-        "output": [
-          "Of the last 6 commit messages 6 mention Claude"
-        ]
-      }
-    ],
     "ReadmeCheck": [
       {
         "name": "README mentions AI usage",
@@ -41,7 +30,18 @@
         ]
       }
     ],
-    "ContributorsCheck": []
+    "ContributorsCheck": [],
+    "CommitsCheck": [
+      {
+        "name": "Co-author check",
+        "score": {
+          "SuspectedAi": 1.0
+        },
+        "output": [
+          "Of the last 6 commit messages 6 mention Claude"
+        ]
+      }
+    ]
   },
   "overall_score": 1.0
 }
