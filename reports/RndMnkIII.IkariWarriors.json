@@ -1,7 +1,6 @@
 {
-  "last_run": 1798838973226,
+  "last_run": 1798857929675,
   "results": {
-    "ContributorsCheck": [],
     "DeclarationCheck": [],
     "CommitsCheck": [
       {
@@ -24,7 +23,8 @@
           "Both were developed by **Claude** (Anthropic's AI model), under the direction of @RndMnkIII"
         ]
       }
-    ]
+    ],
+    "ContributorsCheck": []
   },
   "overall_score": 1.0
 }
